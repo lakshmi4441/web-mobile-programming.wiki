@@ -4,13 +4,19 @@
 
 installations:
 * Github:
- file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.49.56%20PM.png
+ ![git hub](file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.49.56%20PM.png)
 
 * WebStorm:
-file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.12.14%20PM.png
+*[web](file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.12.14%20PM.png)
+*[](file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.13.06%20PM.png)
+ And  I have created an issue in git hub 
+* (file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.59.48%20PM.png)
 
-file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.13.06%20PM.png
- And  I have created an issue in git hub
+I have created the new repository .
+I have created a HTML page in web Storm.
+*[HTML](file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.39.56%20PM.png)
+Shown in the HTML web page.
+*[web page](file:///Users/lakshmikorrapati/Desktop/Screen%20Shot%202019-08-24%20at%202.39.42%20PM.png)
+
+
  
-
-
