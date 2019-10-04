@@ -1,0 +1,10 @@
+Web-Mobile Programming-ICP-4
+ created by 
+Lakshmi korrapati
+Task-1
+
+* The background of the empty frame with relevant image and text will change when the cursor click on the relevent image.
+
+https://github.com/lakshmi4441/web-mobile-programming/blob/master/ICP-4/screenshots/Screen%20Shot%202019-09-14%20at%209.28.04%20PM.png
+
+ * when hovered on the first image, it should change the contents both background- image and text of the empty frame as shown in Image.
