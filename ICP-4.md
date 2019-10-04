@@ -11,6 +11,9 @@ https://github.com/lakshmi4441/web-mobile-programming/blob/master/ICP-4/screensh
 
 OUTPUT:
 https://github.com/lakshmi4441/web-mobile-programming/blob/master/ICP-4/screenshots/Screen%20Shot%202019-09-14%20at%209.31.50%20PM.png
+https://github.com/lakshmi4441/web-mobile-programming/blob/master/ICP-4/screenshots/Screen%20Shot%202019-09-14%20at%209.28.15%20PM.png
 
 
+Task-2
+• Create an app which makes the call to the GitHub API (https://api.github.com/) and displays user's account details when any user is searched by username
 
