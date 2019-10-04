@@ -18,3 +18,13 @@ Task-2
 • Create an app which makes the call to the GitHub API (https://api.github.com/) and displays user's account details when any user is searched by username.
 
 
+
+• Name of the user
+• ID of the user
+• Profile picture
+• Link to the user's account
+• Followers
+• Number of repositories
+• Following
+• List of repos
+
